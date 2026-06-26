@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#ff4f9a" />
+  <title>Charos Admin ❤️</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <main class="admin-page">
+    <div class="bg-orb orb-one"></div>
+    <div class="bg-orb orb-two"></div>
+
+    <section id="loginView" class="admin-login">
+      <div class="login-card">
+        <div class="login-icon">🔐</div>
+        <h1>Admin</h1>
+        <p>Javoblarni ko‘rish uchun parol kiriting.</p>
+        <input id="passwordInput" class="admin-input" type="password" placeholder="Parol" autocomplete="current-password" />
+        <button id="loginBtn" class="admin-btn primary">Kirish</button>
+      </div>
+    </section>
+
+    <section id="adminView" class="admin-shell hidden">
+      <header class="admin-header">
+        <div class="admin-title-box">
+          <div class="admin-title-icon">💌</div>
+          <div>
+            <h1>Javoblar</h1>
+            <p>Charos bergan javoblar chiroyli tartibda shu yerda turadi.</p>
+          </div>
+        </div>
+        <div class="admin-actions">
+          <button id="refreshBtn" class="admin-btn ghost">Yangilash</button>
+          <button id="deleteAllBtn" class="admin-btn danger">Hammasini o‘chirish</button>
+          <button id="logoutBtn" class="admin-btn ghost">Chiqish</button>
+        </div>
+      </header>
+
+      <div class="admin-toolbar">
+        <strong id="countText">0 ta javob</strong>
+        <input id="searchInput" class="admin-search" type="search" placeholder="Qidirish..." />
+      </div>
+
+      <div id="answersList" class="answers-grid"></div>
+    </section>
+  </main>
+
+  <div id="detailModal" class="admin-modal" aria-hidden="true">
+    <div class="admin-modal-card" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <div class="admin-modal-head">
+        <div>
+          <span>Detail</span>
+          <h2 id="modalTitle">Javob</h2>
+        </div>
+        <button id="closeModalBtn" class="modal-close" type="button">×</button>
+      </div>
+      <div id="modalBody" class="admin-modal-body"></div>
+    </div>
+  </div>
+
+  <script src="./config.js"></script>
+  <script src="./admin.js"></script>
+</body>
+</html>

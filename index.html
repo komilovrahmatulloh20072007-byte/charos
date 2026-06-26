@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#ff4f9a" />
+  <title>Charos uchun ❤️</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <main class="love-app">
+    <div class="bg-orb orb-one"></div>
+    <div class="bg-orb orb-two"></div>
+    <div class="bg-orb orb-three"></div>
+    <div id="fxLayer" class="fx-layer"></div>
+
+    <section class="phone-wrap">
+      <div class="top-pill">
+        <span>Charos uchun maxsus</span>
+        <b>❤️</b>
+      </div>
+
+      <form id="loveForm" class="love-panel" novalidate>
+        <div class="progress-wrap">
+          <div class="progress-meta">
+            <span id="stepCounter">1 / 9</span>
+            <span id="stepName">Welcome</span>
+          </div>
+          <div class="progress-line"><i id="progressBar"></i></div>
+        </div>
+
+        <div id="stepsRoot"></div>
+
+        <div class="nav-row" id="navRow">
+          <button type="button" class="btn ghost" id="backBtn">Ortga</button>
+          <button type="button" class="btn main" id="nextBtn">Keyingisi ❤️</button>
+        </div>
+      </form>
+    </section>
+  </main>
+
+  <script src="./config.js"></script>
+  <script src="./script.js"></script>
+</body>
+</html>
